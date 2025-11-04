@@ -20,12 +20,19 @@ gh issue list --json number,title,state | jq 'sort_by(.number)'
 
 ### different sorts by columns
 `gh issue list | sort -k1`
+
 `gh issue list | sort -k2`
+
 `gh issue list | sort -k3`
+
 `gh issue list | sort -k4`
+
 `gh issue list | sort -k3 -r`
+
 `gh issue list | sort -k1 -n`
+
 `gh issue list | sort -k1 -n |more`
+
 `gh issue list | sort -k2 -n`
 
 ### all issues assigned to me (or I am guessing by other assignees? by specifying their gh handle)
