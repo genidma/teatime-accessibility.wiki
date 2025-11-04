@@ -43,3 +43,6 @@ gh issue list --author @me
 
 ### all issue with the label bug and issue still open
 gh issue list --label "bug" --state open
+
+### and the command to extract the commands above 😉 (Courtesy of Lingma)
+`history | grep gh | uniq -c | awk '{==""; print substr(,3)}'`
