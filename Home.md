@@ -1,7 +1,7 @@
 Welcome to the teatime-accessibility wiki!
 
 
-### # Useful `gh` command line options
+# Useful `gh` command line options
 
 ### list all issues in the repo
 gh issue list
